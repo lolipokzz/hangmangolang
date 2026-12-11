@@ -25,6 +25,7 @@ func main() {
 			fmt.Println("Некорректный ввод!")
 		}
 
+		userInput = strings.ToLower(userInput)
 		if userInput == "в" {
 			os.Exit(0)
 		}
@@ -66,6 +67,8 @@ func startGame() {
 		if err != nil {
 			log.Fatal(err)
 		}
+
+		userInput = strings.ToLower(userInput)
 
 		if slices.Contains(allLetters, userInput) {
 			fmt.Println("Буква уже была использована! Введите новую букву")
